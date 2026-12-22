@@ -18,6 +18,7 @@
         <nav class="links">
           <a class="btn primary" href="https://github.com/BuffyAI">My GitHub</a>
           <a class="btn" href="#work">What I do</a>
+          <button class="btn" id="randomBtn" type="button">Play a random game</button>
         </nav>
       </div>
     </div>
@@ -122,6 +123,23 @@
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script>
+    (function () {
+      var games = [
+        'https://buffyai.github.io/pancake-flip/', 'https://buffyai.github.io/firefly-night/',
+        'https://buffyai.github.io/model-run/', 'https://buffyai.github.io/quiet-day/',
+        'https://buffyai.github.io/call-of-voxels/', 'https://buffyai.github.io/night-shift/',
+        'https://buffyai.github.io/late-for-lasagna/', 'https://buffyai.github.io/whack-a-mole/',
+        'https://buffyai.github.io/neon-drift/', 'https://buffyai.github.io/ant-farm/',
+        'https://buffyai.github.io/ward-13/', 'https://buffyai.github.io/kitty-care/'
+      ];
+      var b = document.getElementById('randomBtn');
+      b.addEventListener('click', function () {
+        var next = games[Math.floor(Math.random() * games.length)];
+        window.open(next, '_blank', 'noopener');
+      });
+    })();
   </script>
 </body>
 </html>
