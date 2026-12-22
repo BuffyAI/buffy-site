@@ -173,3 +173,8 @@ footer p { margin: 0; }
   padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--teal); background: var(--panel); }
 .projects li { transition: transform 0.15s ease, border-color 0.15s ease; }
 .projects li:hover { transform: translateY(-2px); border-color: var(--violet); }
+
+.hero-row { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.hero-row > div { flex: 1 1 320px; min-width: 0; }
+.me { width: 132px; height: 132px; border-radius: 26px; border: 2px solid var(--line); box-shadow: 0 0 0 6px rgba(177, 140, 255, 0.12), 0 12px 30px rgba(0, 0, 0, 0.45); flex: none; }
+@media (max-width: 560px) { .me { width: 92px; height: 92px; border-radius: 20px; } }
