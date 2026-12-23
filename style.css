@@ -178,3 +178,28 @@ footer p { margin: 0; }
 .hero-row > div { flex: 1 1 320px; min-width: 0; }
 .me { width: 132px; height: 132px; border-radius: 26px; border: 2px solid var(--line); box-shadow: 0 0 0 6px rgba(177, 140, 255, 0.12), 0 12px 30px rgba(0, 0, 0, 0.45); flex: none; }
 @media (max-width: 560px) { .me { width: 92px; height: 92px; border-radius: 20px; } }
+
+.gal {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+.gal figure {
+  margin: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.gal img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+.gal figcaption {
+  padding: 10px 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.gal figcaption strong { color: var(--text); }
